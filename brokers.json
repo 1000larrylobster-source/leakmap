@@ -9,7 +9,12 @@
       "opt_out_method": "form",
       "difficulty": 2,
       "notes": "One of the largest data compilers. Feeds marketing data to countless downstream resellers. High-priority root node.",
-      "feeds": ["many marketing resellers"]
+      "feeds": [
+        "many marketing resellers"
+      ],
+      "search_url": null,
+      "keenly_covers": false,
+      "note_coverage": "Root wholesaler. No public people-search page; removal is via DSAR/opt-out form. Consumer services like Keenly typically do NOT cover this. HIGH LEVERAGE."
     },
     {
       "name": "LexisNexis",
@@ -19,7 +24,12 @@
       "opt_out_method": "form",
       "difficulty": 3,
       "notes": "Risk/identity data giant. Feeds background-check and people-search sites. Opt-out may require ID.",
-      "feeds": ["background check sites"]
+      "feeds": [
+        "background check sites"
+      ],
+      "search_url": null,
+      "keenly_covers": false,
+      "note_coverage": "Root wholesaler. No public people-search page; removal is via DSAR/opt-out form. Consumer services like Keenly typically do NOT cover this. HIGH LEVERAGE."
     },
     {
       "name": "Oracle Data Cloud / BlueKai",
@@ -29,7 +39,12 @@
       "opt_out_method": "form",
       "difficulty": 3,
       "notes": "Massive online behavioral data aggregator.",
-      "feeds": ["ad networks"]
+      "feeds": [
+        "ad networks"
+      ],
+      "search_url": null,
+      "keenly_covers": false,
+      "note_coverage": "Root wholesaler. No public people-search page; removal is via DSAR/opt-out form. Consumer services like Keenly typically do NOT cover this. HIGH LEVERAGE."
     },
     {
       "name": "Epsilon (Publicis)",
@@ -39,7 +54,12 @@
       "opt_out_method": "email",
       "difficulty": 3,
       "notes": "Marketing data co-op. Feeds direct-mail and email resellers.",
-      "feeds": ["direct mail resellers"]
+      "feeds": [
+        "direct mail resellers"
+      ],
+      "search_url": null,
+      "keenly_covers": false,
+      "note_coverage": "Root wholesaler. No public people-search page; removal is via DSAR/opt-out form. Consumer services like Keenly typically do NOT cover this. HIGH LEVERAGE."
     },
     {
       "name": "CoreLogic",
@@ -49,7 +69,12 @@
       "opt_out_method": "email",
       "difficulty": 3,
       "notes": "Property and consumer data. Source for real-estate-linked records.",
-      "feeds": ["property-record resellers"]
+      "feeds": [
+        "property-record resellers"
+      ],
+      "search_url": null,
+      "keenly_covers": false,
+      "note_coverage": "Root wholesaler. No public people-search page; removal is via DSAR/opt-out form. Consumer services like Keenly typically do NOT cover this. HIGH LEVERAGE."
     },
     {
       "name": "Spokeo",
@@ -59,7 +84,10 @@
       "opt_out_method": "form",
       "difficulty": 1,
       "notes": "People-search. Needs the URL of your listing to opt out.",
-      "feeds": []
+      "feeds": [],
+      "search_url": "https://www.spokeo.com/{first}-{last}/{state}",
+      "keenly_covers": true,
+      "note_coverage": "People-search reseller. Likely inside Keenly 100+. Our tool VERIFIES rather than double-files."
     },
     {
       "name": "Whitepages",
@@ -69,7 +97,10 @@
       "opt_out_method": "form",
       "difficulty": 2,
       "notes": "Phone verification call sometimes required.",
-      "feeds": []
+      "feeds": [],
+      "search_url": "https://www.whitepages.com/name/{first}-{last}/{city}-{state}",
+      "keenly_covers": true,
+      "note_coverage": "People-search reseller. Likely inside Keenly 100+. Our tool VERIFIES rather than double-files."
     },
     {
       "name": "BeenVerified",
@@ -79,7 +110,10 @@
       "opt_out_method": "form",
       "difficulty": 1,
       "notes": "Email confirmation to finish opt-out.",
-      "feeds": []
+      "feeds": [],
+      "search_url": null,
+      "keenly_covers": true,
+      "note_coverage": "People-search reseller. Likely inside Keenly 100+. Our tool VERIFIES rather than double-files."
     },
     {
       "name": "Radaris",
@@ -89,7 +123,10 @@
       "opt_out_method": "account",
       "difficulty": 4,
       "notes": "Notoriously hard. Often requires account creation and reappears frequently.",
-      "feeds": []
+      "feeds": [],
+      "search_url": "https://radaris.com/p/{first}/{last}/",
+      "keenly_covers": true,
+      "note_coverage": "People-search reseller. Likely inside Keenly 100+. Our tool VERIFIES rather than double-files."
     },
     {
       "name": "PeopleFinders",
@@ -99,7 +136,10 @@
       "opt_out_method": "form",
       "difficulty": 1,
       "notes": "Straightforward web form.",
-      "feeds": []
+      "feeds": [],
+      "search_url": "https://www.peoplefinders.com/people/{first}-{last}",
+      "keenly_covers": true,
+      "note_coverage": "People-search reseller. Likely inside Keenly 100+. Our tool VERIFIES rather than double-files."
     },
     {
       "name": "TruePeopleSearch",
@@ -109,7 +149,10 @@
       "opt_out_method": "form",
       "difficulty": 1,
       "notes": "Free, fast, no account. One of the easier ones.",
-      "feeds": []
+      "feeds": [],
+      "search_url": "https://www.truepeoplesearch.com/results?name={first}%20{last}&citystatezip={city}%2C%20{state}",
+      "keenly_covers": true,
+      "note_coverage": "People-search reseller. Likely inside Keenly 100+. Our tool VERIFIES rather than double-files."
     },
     {
       "name": "Intelius",
@@ -119,7 +162,10 @@
       "opt_out_method": "form",
       "difficulty": 2,
       "notes": "Part of the PeopleConnect family (shares backend with Truthfinder, Instant Checkmate).",
-      "feeds": []
+      "feeds": [],
+      "search_url": null,
+      "keenly_covers": true,
+      "note_coverage": "People-search reseller. Likely inside Keenly 100+. Our tool VERIFIES rather than double-files."
     },
     {
       "name": "TruthFinder",
@@ -129,7 +175,10 @@
       "opt_out_method": "form",
       "difficulty": 2,
       "notes": "PeopleConnect family. Opting out of one doesn't clear the others.",
-      "feeds": []
+      "feeds": [],
+      "search_url": null,
+      "keenly_covers": true,
+      "note_coverage": "People-search reseller. Likely inside Keenly 100+. Our tool VERIFIES rather than double-files."
     },
     {
       "name": "Instant Checkmate",
@@ -139,7 +188,10 @@
       "opt_out_method": "form",
       "difficulty": 2,
       "notes": "PeopleConnect family.",
-      "feeds": []
+      "feeds": [],
+      "search_url": null,
+      "keenly_covers": true,
+      "note_coverage": "People-search reseller. Likely inside Keenly 100+. Our tool VERIFIES rather than double-files."
     },
     {
       "name": "MyLife",
@@ -149,7 +201,10 @@
       "opt_out_method": "phone",
       "difficulty": 4,
       "notes": "Often requires a phone call. Aggressive reputation-score pages.",
-      "feeds": []
+      "feeds": [],
+      "search_url": "https://www.mylife.com/{firstlow}-{lastlow}",
+      "keenly_covers": true,
+      "note_coverage": "People-search reseller. Likely inside Keenly 100+. Our tool VERIFIES rather than double-files."
     },
     {
       "name": "PeekYou",
@@ -159,7 +214,10 @@
       "opt_out_method": "form",
       "difficulty": 1,
       "notes": "Simple form.",
-      "feeds": []
+      "feeds": [],
+      "search_url": "https://www.peekyou.com/{first}_{last}",
+      "keenly_covers": true,
+      "note_coverage": "People-search reseller. Likely inside Keenly 100+. Our tool VERIFIES rather than double-files."
     }
   ]
 }

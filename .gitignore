@@ -3,3 +3,7 @@ dossier.json
 canaries.json
 requests/
 *.local.*
+scan-results.json
+dossier.json
+canaries.json
+requests/
