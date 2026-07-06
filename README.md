@@ -114,3 +114,11 @@ Jon Fin. I build machines that run businesses; the live one runs at
 name.
 
 MIT licensed. See [LICENSE](LICENSE).
+
+## Pipeline status
+
+- `scan.py` — check which brokers list you right now (headless). **Working.**
+- `remove.py` — generate the full removal packet, root-first (aggregators consumer
+  services skip). Stage-only; filing under your name stays a human go. **Working.**
+- `dsar.py` / `map.py` / `canary.py` — letters, graph, leak-tracing. **Working.**
+- Next: verification ledger (re-scan windows confirm removals stuck).
