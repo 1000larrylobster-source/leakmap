@@ -1,0 +1,5 @@
+# Real identity data. Never commit these.
+dossier.json
+canaries.json
+requests/
+*.local.*

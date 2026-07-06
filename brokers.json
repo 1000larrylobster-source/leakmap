@@ -1,0 +1,165 @@
+{
+  "_comment": "Data broker registry. layer: source | aggregator | reseller. The graph: source -> aggregator -> reseller. Deleting only resellers fails because aggregators re-feed them. opt_out_method: form | email | mail | phone | account. difficulty: 1 (easy web form) to 5 (mail/notarized ID). feeds: which downstream brokers this one is known to supply.",
+  "brokers": [
+    {
+      "name": "Acxiom (LiveRamp)",
+      "layer": "aggregator",
+      "url": "https://www.acxiom.com",
+      "opt_out_url": "https://isapps.acxiom.com/optout/optout.aspx",
+      "opt_out_method": "form",
+      "difficulty": 2,
+      "notes": "One of the largest data compilers. Feeds marketing data to countless downstream resellers. High-priority root node.",
+      "feeds": ["many marketing resellers"]
+    },
+    {
+      "name": "LexisNexis",
+      "layer": "aggregator",
+      "url": "https://www.lexisnexis.com",
+      "opt_out_url": "https://optout.lexisnexis.com",
+      "opt_out_method": "form",
+      "difficulty": 3,
+      "notes": "Risk/identity data giant. Feeds background-check and people-search sites. Opt-out may require ID.",
+      "feeds": ["background check sites"]
+    },
+    {
+      "name": "Oracle Data Cloud / BlueKai",
+      "layer": "aggregator",
+      "url": "https://www.oracle.com/cx/advertising",
+      "opt_out_url": "https://www.oracle.com/legal/privacy/marketing-cloud-data-cloud-privacy-policy.html",
+      "opt_out_method": "form",
+      "difficulty": 3,
+      "notes": "Massive online behavioral data aggregator.",
+      "feeds": ["ad networks"]
+    },
+    {
+      "name": "Epsilon (Publicis)",
+      "layer": "aggregator",
+      "url": "https://www.epsilon.com",
+      "opt_out_url": "https://www.epsilon.com/privacy-policy",
+      "opt_out_method": "email",
+      "difficulty": 3,
+      "notes": "Marketing data co-op. Feeds direct-mail and email resellers.",
+      "feeds": ["direct mail resellers"]
+    },
+    {
+      "name": "CoreLogic",
+      "layer": "aggregator",
+      "url": "https://www.corelogic.com",
+      "opt_out_url": "https://www.corelogic.com/privacy/",
+      "opt_out_method": "email",
+      "difficulty": 3,
+      "notes": "Property and consumer data. Source for real-estate-linked records.",
+      "feeds": ["property-record resellers"]
+    },
+    {
+      "name": "Spokeo",
+      "layer": "reseller",
+      "url": "https://www.spokeo.com",
+      "opt_out_url": "https://www.spokeo.com/optout",
+      "opt_out_method": "form",
+      "difficulty": 1,
+      "notes": "People-search. Needs the URL of your listing to opt out.",
+      "feeds": []
+    },
+    {
+      "name": "Whitepages",
+      "layer": "reseller",
+      "url": "https://www.whitepages.com",
+      "opt_out_url": "https://www.whitepages.com/suppression-requests",
+      "opt_out_method": "form",
+      "difficulty": 2,
+      "notes": "Phone verification call sometimes required.",
+      "feeds": []
+    },
+    {
+      "name": "BeenVerified",
+      "layer": "reseller",
+      "url": "https://www.beenverified.com",
+      "opt_out_url": "https://www.beenverified.com/app/optout/search",
+      "opt_out_method": "form",
+      "difficulty": 1,
+      "notes": "Email confirmation to finish opt-out.",
+      "feeds": []
+    },
+    {
+      "name": "Radaris",
+      "layer": "reseller",
+      "url": "https://radaris.com",
+      "opt_out_url": "https://radaris.com/control/privacy",
+      "opt_out_method": "account",
+      "difficulty": 4,
+      "notes": "Notoriously hard. Often requires account creation and reappears frequently.",
+      "feeds": []
+    },
+    {
+      "name": "PeopleFinders",
+      "layer": "reseller",
+      "url": "https://www.peoplefinders.com",
+      "opt_out_url": "https://www.peoplefinders.com/opt-out",
+      "opt_out_method": "form",
+      "difficulty": 1,
+      "notes": "Straightforward web form.",
+      "feeds": []
+    },
+    {
+      "name": "TruePeopleSearch",
+      "layer": "reseller",
+      "url": "https://www.truepeoplesearch.com",
+      "opt_out_url": "https://www.truepeoplesearch.com/removal",
+      "opt_out_method": "form",
+      "difficulty": 1,
+      "notes": "Free, fast, no account. One of the easier ones.",
+      "feeds": []
+    },
+    {
+      "name": "Intelius",
+      "layer": "reseller",
+      "url": "https://www.intelius.com",
+      "opt_out_url": "https://www.intelius.com/opt-out",
+      "opt_out_method": "form",
+      "difficulty": 2,
+      "notes": "Part of the PeopleConnect family (shares backend with Truthfinder, Instant Checkmate).",
+      "feeds": []
+    },
+    {
+      "name": "TruthFinder",
+      "layer": "reseller",
+      "url": "https://www.truthfinder.com",
+      "opt_out_url": "https://www.truthfinder.com/opt-out",
+      "opt_out_method": "form",
+      "difficulty": 2,
+      "notes": "PeopleConnect family. Opting out of one doesn't clear the others.",
+      "feeds": []
+    },
+    {
+      "name": "Instant Checkmate",
+      "layer": "reseller",
+      "url": "https://www.instantcheckmate.com",
+      "opt_out_url": "https://www.instantcheckmate.com/opt-out",
+      "opt_out_method": "form",
+      "difficulty": 2,
+      "notes": "PeopleConnect family.",
+      "feeds": []
+    },
+    {
+      "name": "MyLife",
+      "layer": "reseller",
+      "url": "https://www.mylife.com",
+      "opt_out_url": "https://www.mylife.com/ccpa/index.pubview",
+      "opt_out_method": "phone",
+      "difficulty": 4,
+      "notes": "Often requires a phone call. Aggressive reputation-score pages.",
+      "feeds": []
+    },
+    {
+      "name": "PeekYou",
+      "layer": "reseller",
+      "url": "https://www.peekyou.com",
+      "opt_out_url": "https://www.peekyou.com/about/contact/optout",
+      "opt_out_method": "form",
+      "difficulty": 1,
+      "notes": "Simple form.",
+      "feeds": []
+    }
+  ]
+}
